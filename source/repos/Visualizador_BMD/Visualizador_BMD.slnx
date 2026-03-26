@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Visualizador_BMD/Visualizador_BMD.vcxproj" Id="0f5ded4c-6ff0-4701-bbcd-3b8cbeb2e56d" />
+</Solution>

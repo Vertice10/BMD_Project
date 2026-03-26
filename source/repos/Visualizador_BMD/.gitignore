@@ -1,0 +1,13 @@
+.vs/
+out/
+build/
+bin/
+obj/
+*.user
+*.suo
+*.pdb
+*.exe
+Debug/
+Release/
+x64/
+x86/
